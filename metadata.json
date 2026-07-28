@@ -1,0 +1,8 @@
+{
+  "name": "Remix Bike Service Pro",
+  "description": "Enterprise Bike Service \u0026 Billing Management System with Job Cards, GST Invoicing, Inventory, Mechanics Performance \u0026 Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
